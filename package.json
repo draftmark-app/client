@@ -1,5 +1,5 @@
 {
-  "name": "draftmark-client",
+  "name": "@draftmark-app/client",
   "version": "0.1.0",
   "description": "Isomorphic TypeScript client for the Draftmark API (shared by the dm CLI and the VS Code extension)",
   "type": "module",

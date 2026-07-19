@@ -1,4 +1,4 @@
-# draftmark-client
+# @draftmark-app/client
 
 Isomorphic TypeScript client for the [Draftmark](https://draftmark.app) v1 API.
 Zero runtime dependencies; runs anywhere `fetch` is available (Node 18+, VS Code
@@ -8,13 +8,13 @@ extension.
 ## Install
 
 ```bash
-npm install draftmark-client
+npm install @draftmark-app/client
 ```
 
 ## Usage
 
 ```ts
-import { DraftmarkClient } from "draftmark-client";
+import { DraftmarkClient } from "@draftmark-app/client";
 
 // An account API key (acct_...) covers the full owner lifecycle for docs it
 // creates: create, update, delete, comment, resolve.
@@ -69,7 +69,7 @@ Typed methods throw `DraftmarkApiError` (`.status`, `.code`, `.message`,
 `request()`, which return `{ ok, status, data }`.
 
 ```ts
-import { DraftmarkApiError } from "draftmark-client";
+import { DraftmarkApiError } from "@draftmark-app/client";
 
 try {
   await dm.createComment(slug, { body: "hi" });

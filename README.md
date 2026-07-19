@@ -95,4 +95,4 @@ npm run build   # tsc → dist/ (ESM + .d.ts)
 
 ## License
 
-MIT © Rumbo Labs
+MIT © [Rumbo Labs](https://rumbolabs.net)

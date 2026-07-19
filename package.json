@@ -1,0 +1,34 @@
+{
+  "name": "draftmark-client",
+  "version": "0.1.0",
+  "description": "Isomorphic TypeScript client for the Draftmark API (shared by the dm CLI and the VS Code extension)",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepublishOnly": "npm run build"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "draftmark",
+    "markdown",
+    "api-client"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.8.2"
+  }
+}

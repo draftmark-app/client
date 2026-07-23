@@ -128,6 +128,8 @@ export interface Review {
   id: string;
   reviewer_name: string;
   reviewer_type: AuthorType;
+  /** Present on GET list: server-derived "this is your review" flag. */
+  mine?: boolean;
   created_at: string;
 }
 
